@@ -1,1 +1,5 @@
 avito_results.txt
+*.log
+output.txt
+results/
+temp/
