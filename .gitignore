@@ -3,3 +3,44 @@ avito_results.txt
 output.txt
 results/
 temp/
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and output
+*.log
+*.out
+*.tmp
+output.txt
+results/
+temp/
+downloads/
+
+# Chrome driver (если undetected-chromedriver скачивает локально)
+chromedriver.exe
+chromedriver
+driver/
+
+# Project specific
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db
